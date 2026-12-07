@@ -1,1 +1,1 @@
-print ("helo word")
+print ("welcome to git word")

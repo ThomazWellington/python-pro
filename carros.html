@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roda Redonda Motors</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="icon" type="image/x-icon" href="img/roda redonda logo 2.0.png">
+</head>
+<body>
+
+    <!-- Modal Interesse -->
+     <div id="modal-interesse" class="modal">
+        <div class="modal-content">
+            <h2 class="caption center-align light">Preecha o Formulário Abaixo</h2>
+              <div class="row">
+                <div class="row">
+                    <div class="input-field col s12">
+                        <i class="material-icons prefix">account_circle</i>
+                        <input id="icon_prefix" type="text" class="validate">
+                        <label for="icon_prefix">Nome Completo</label>
+                    </div> 
+                </div>
+                <div class="row">
+                    <div class="input-field col s6">
+                        <i class="material-icons prefix">phone</i>
+                        <input id="icon_telephone" type="tel" class="validate">
+                        <label for="icon_telephone">Telephone</label>
+                    </div>
+                    <div class="input-field col s6">
+                        <i class="material-icons prefix">mail</i>
+                        <input id="email" type="email" class="validate">
+                        <label for="email">Email</label>
+                        <span class="helper-text" data-error="errado" data-success="certo"></span>
+                    </div>
+                </div>  
+            </div>
+                <div class="row">
+                <form class="col s12">
+                    <div class="row">
+                    <div class="input-field col s12">
+                        <textarea id="textarea2" class="materialize-textarea" data-length="220"></textarea>
+                        <label for="textarea2">Mensagem</label>
+                    </div>
+                    </div>
+                </form>
+                </div>
+        </div>
+        <div class="modal-footer">
+            <a href="#!" class="modal-close waves-effect waves-red btn-flat">Cancelar</a>
+            <a href="#!" class="modal-close waves-effect btn indigo" id="btn-confirmar">Confirmar interesse</a>
+        </div>
+    </div>
+    <!-- Cabeçário -->
+    <nav class="grey darken-4">
+            <a href="#" data-target="slide-out" class="sidenav-trigger">
+                <i class="material-icons">menu</i>
+            </a>
+
+            <div class="nav-wrapper container">
+                <a href="#" class="brand-logo" style="display: flex; align-items: center; gap: 10px;">
+                    <img src="img/roda redonda logo 2.0.png" alt="Logo Roda Redonda Motors" style="height: 48px; width: auto;">
+                    Roda Redonda Motors
+                </a>
+                
+
+                <!-- Menu desktop -->
+                <ul class="right hide-on-med-and-down">
+                    <li><a href="index.html">Home</a></li>
+                </ul>
+
+                <!-- Menu mobile -->
+                <ul id="slide-out" class="sidenav">
+                    <li><a href="#section-carros"><i class="material-icons">directions_car</i>Carros</a></li>
+                    <li><a href="#sobre"><i class="material-icons">person</i>Sobre</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- HB20 -->
+        <div class="row">
+            <div class="col s12 m6 l4">
+                <div id="hb20" class="card">
+                    <div class="card-image">
+                        <img src="img/hb20.jpg" alt="Hyundai HB20" class="materialboxed">
+                        <span class="card-title">Hyundai HB20</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Hyundai HB20 1.0 Comfort (Manual) – O Compacto Perfeito para o Seu Dia a Dia!</p>
+                        <p class="indigo-text" style="font-size: 1.2rem;">R$ 79.900</p>
+                    </div>
+                    <div class="card-action">
+                        <a href="#modal-interesse" class="btn indigo modal-trigger btn-comprar"
+                           data-carro="VW Polo" data-preco="R$ 108.990">Interesse</a>
+                           <a href="carros.html" class="indigo-text">  Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-content">
+                        <p>Ano de Fabricação: 2022 / Modelo 2023</p>
+                        <p>Quilómetros Rodados: 34.500 km</p>
+                        <p>Câmbio: Manual de 5 velocidades</p>
+                        <p>Carroceria: Hatchback (5 portas)</p>
+                        <p>Combustível: Flex (Gasolina e Etanol)</p>
+                        <p>Final da Placa: 4</p>
+                        <p>Cor: Prata (Fosco)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="col s12">
+                <div class="divider">&nbsp;</div>
+            </div>
+
+        <!-- HR-V -->
+        <div class="row">
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="img/honda hrv (2).jpg" alt="Honda HR-V" class="materialboxed">
+                        <span class="card-title">Honda HR-V</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Honda HR-V 1.5 Turbo Touring (Automático) – O SUV Premium no Topo da Tecnologia e Desempenho!</p>
+                        <p class="indigo-text" style="font-size: 1.2rem;">R$ 152.590</p>
+                    </div>
+                    <div class="card-action">
+                        <a href="#modal-interesse" class="btn indigo modal-trigger btn-comprar"
+                           data-carro="VW Polo" data-preco="R$ 108.990">Interesse</a>
+                           <a href="carros.html" class="indigo-text">  Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-content">
+                        <p>Ano de Fabricação: 2023 / Modelo 2024</p>
+                        <p>Quilómetros Rodados: 21.200 km</p>
+                        <p>Câmbio: Automático CVT de 7 marchas simuladas</p>
+                        <p>Carroceria: SUV Compacto</p>
+                        <p>Combustível: Flex (Gasolina e Etanol)</p>
+                        <p>Final da Placa: 7</p>
+                        <p>Cor: Vermelho Carmesin (Metálico)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Hyundai i30 -->>
+        <div class="row">
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="img/2025-hyundai-i30-sedan-review-2.jpg" alt="Hyundai-i30" class="materialboxed">
+                        <span class="card-title">Hyundai i30</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Hyundai i30 N Line 1.5 Turbo Mild-Hybrid (Automático) 2025 – A Evolução do Hatchback Europeu com Tecnologia e Design Desportivo!</p>
+                        <p class="indigo-text" style="font-size: 1.2rem;">R$ 134.990</p>
+                    </div>
+                    <div class="card-action">
+                        <a href="#modal-interesse" class="btn indigo modal-trigger btn-comprar"
+                           data-carro="VW Polo" data-preco="R$ 108.990">Interesse</a>
+                           <a href="carros.html" class="indigo-text">  Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-content">
+                        <p>Ano de Fabricação: 2024 / Modelo 2025</p>
+                        <p>Quilómetros Rodados: 8.500 km</p>
+                        <p>Câmbio: Automatizado DCT de 7 velocidades (dupla embreagem)</p>
+                        <p>Carroceria: Hatchback Médio</p>
+                        <p>Combustível: Gasolina / Híbrido Leve (Mild-Hybrid de 48V)</p>
+                        <p>Final da Placa: 5</p>
+                        <p>Cor: Cinza Shadow (Sólido Especial)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Civic -->
+        <div class="row">
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="img/civic.jpg" alt="Honda Civic" class="materialboxed">
+                        <span class="card-title">Honda Civic</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Honda Civic Touring Hybrid (Automático) 2025 – A Obra-Prima da Engenharia Automóvel com Tecnologia e-:HEV!</p>
+                        <p class="indigo-text" style="font-size: 1.2rem;">R$ 178.900</p>
+                    </div>
+                    <div class="card-action">
+                        <a href="#modal-interesse" class="btn indigo modal-trigger btn-comprar"
+                           data-carro="VW Polo" data-preco="R$ 108.990">Interesse</a>
+                           <a href="carros.html" class="indigo-text">  Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-content">
+                        <p>Ano de Fabricação: 2024 / Modelo 2025</p>
+                        <p>Quilómetros Rodados: 11.200 km</p>
+                        <p>Câmbio: Automático e-CVT (Transmissão Eletrónica)</p>
+                        <p>Carroceria: Sedã Médio Premium</p>
+                        <p>Combustível: Gasolina / Híbrido Autocarregável (e-HEV)</p>
+                        <p>Final da Placa: 8</p>
+                        <p>Cor: Preto (Metálico)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Corolla -->
+        <div class="row">
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="img/corolla.jpg" alt="Toyota Corolla" class="materialboxed">
+                        <span class="card-title">Toyota Corolla</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Toyota Corolla Altis Premium Hybrid (Automático) 2025 – O Sedã Mais Vendido do Mundo na Sua Versão Mais Tecnológica e Eficiente!</p>
+                        <p class="indigo-text" style="font-size: 1.2rem;">R$ 189.990</p>
+                    </div>
+                    <div class="card-action">
+                        <a href="#modal-interesse" class="btn indigo modal-trigger btn-comprar"
+                           data-carro="VW Polo" data-preco="R$ 108.990">Interesse</a>
+                           <a href="carros.html" class="indigo-text">  Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-content">
+                        <p>Ano de Fabricação: 2024 / Modelo 2025</p>
+                        <p>Quilómetros Rodados: 16.400 km</p>
+                        <p>Câmbio: Automático CVT (Transmissão Transaxial Híbrida)</p>
+                        <p>Carroceria: Sedã Médio</p>
+                        <p>Combustível: Flex / Híbrido Autocarregável (Gasolina e Etanol)</p>
+                        <p>Final da Placa: 3</p>
+                        <p>Cor: Cinza Pérola (Perolizado)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VW POLO -->
+        <div class="row">
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="img/polo.jpg" alt="VW Polo" class="materialboxed">
+                        <span class="card-title">VW Polo</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Volkswagen Polo Highline 200 TSI (Automático) 2025 – Tecnologia Alemã e Eficiência Turbo no Hatch Mais Desejado do País!.</p>
+                        <p class="indigo-text" style="font-size: 1.2rem;">R$ 108.990</p>
+                    </div>
+                    <div class="card-action">
+                        <a href="#modal-interesse" class="btn indigo modal-trigger btn-comprar"
+                           data-carro="VW Polo" data-preco="R$ 108.990">Interesse</a>
+                           <a href="carros.html" class="indigo-text">  Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col s12 m6 l4">
+                <div class="card">
+                    <div class="card-content">
+                        <p>Ano de Fabricação: 2024 / Modelo 2025</p>
+                        <p>Quilómetros Rodados: 12.800 km</p>
+                        <p>Câmbio: Automático de 6 velocidades (com borboletas no volante)</p>
+                        <p>Carroceria: Hatchback</p>
+                        <p>Combustível: Flex (Gasolina e Etanol)</p>
+                        <p>Final da Placa: 1</p>
+                        <p>Cor: Preto (Metálico)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

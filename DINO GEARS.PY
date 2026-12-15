@@ -2,22 +2,23 @@
 import random
 
 #variaveis
-cell = Actor("tile_0000", (20, 20), size = (40, 40))
-cell1 = Actor("tile_0001", (20, 20), size = (40, 40))
-cell2 = Actor("tile_0002", (20, 20), size = (40, 40))
-background = Actor("floresta")
-mode = "menu"
+cell = Actor("tile_0000", (20, 20), size = (40, 40)) #pixel do mapa
+cell1 = Actor("tile_0001", (20, 20), size = (40, 40)) #pixel do mapa
+cell2 = Actor("tile_0002", (20, 20), size = (40, 40)) #pixel do mapa
+mode = "menu" #modo de jogo
 mortes = 0
 META_MORTES = 10
 controle_mortes = 0
-TILE_SIZE = 40
+TILE_SIZE = 40 #tamanho de cada pixel
 size_w = 11 # Largura do campo em células
 size_h = 12 # Altura do campo em células
-WIDTH = TILE_SIZE * size_w
-HEIGHT = TILE_SIZE * size_h
+WIDTH = TILE_SIZE * size_w #altura do "terminal"
+HEIGHT = TILE_SIZE * size_h #largura do "terminal"
 
 TITLE = "Dino Guears" # Título do jogo
 FPS = 30 # Quadros por segundo
+
+#mapa
 my_map = [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
         [0, 1, 1, 1, 0, 1, 0, 1, 0, 0, 1],
         [0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 2],
@@ -33,10 +34,10 @@ my_map = [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1],
 
 #personagem
 p = Actor("personagem", (50, 50), size = (70, 70))
-p.top = TILE_SIZE
-p.left = TILE_SIZE
-p.health = 90
-p.attack = 15
+p.top = TILE_SIZE #altura do personagem
+p.left = TILE_SIZE #largura do personagem
+p.health = 90 #vida do player
+p.attack = 15 #dano do player
 
 #dinossauros
 dinos = []
@@ -90,12 +91,12 @@ def draw():
         elif mode == "victory":
             screen.fill((0, 100, 255)) # Um fundo azul para vitória
             screen.draw.text("VOCÊ CONSEGUI!", center=(WIDTH/2, HEIGHT/2 - 20), color="yellow", fontsize=40)
-            screen.draw.text("Você coletou comida suficiene para sua vila", center=(WIDTH/2, HEIGHT/2 + 30), color="white", fontsize=15)
+            screen.draw.text("Você coletou comida suficiene para sua vila e eles sobreviveram o inverno", center=(WIDTH/2, HEIGHT/2 + 30), color="white", fontsize=15)
          #derrota   
         elif mode == "gameover":
             screen.fill((100, 0, 0)) 
             screen.draw.text("GAME OVER", center=(WIDTH/2, HEIGHT/2 - 20), color="white", fontsize=55)
-            screen.draw.text("Parece que você subestimou sua presa", center=(WIDTH/2, HEIGHT/2 + 30), color="orange", fontsize=20)
+            screen.draw.text("Parece que você subestimou sua presa e sua vila está condenada pelo seu fracasso", center=(WIDTH/2, HEIGHT/2 + 30), color="orange", fontsize=20)
             
         #modo de jogo 
         elif mode == "game":
@@ -113,16 +114,11 @@ def draw():
             screen.draw.text(str(controle_mortes), center=(400, HEIGHT - 20), color='white', fontsize=20)
                 
             
-            
-        elif mode == "victory":
-            screen.fill((0, 100, 255))
-            screen.draw.text("VOCÊ VENCEU!", center=(WIDTH/2, HEIGHT/2 - 20), color="yellow", fontsize=50)
-            screen.draw.text("Todos os dinossauros foram derrotados", center=(WIDTH/2, HEIGHT/2 + 30), color="white", fontsize=15)
     
 def on_key_down(key):
     global mode
-    old_x = p.x
-    old_y = p.y
+    old_x = p.x #posição do player
+    old_y = p.y #posição do player
     # começar o jogo
     if mode == "menu":
         if key == keys.SPACE:
